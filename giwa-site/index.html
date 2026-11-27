@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width,initial-scale=1,viewport-fit=cover'>
+<meta name='theme-color' content='#050a1f'>
+<title>ONYL · On-chain Liquidity Intelligence on GIWA</title>
+<meta name='description' content='ONYL turns GIWA liquidity analytics into action: explore pools, track liquidity, compare tokens and swap with the Ammora SDK. Testnet.'>
+<link rel='icon' href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230a1640'/%3E%3Cpath d='M5 20c4-8 7 8 11 0s7 8 11 0' stroke='%2319e3cf' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body>
+<canvas id='bg' aria-hidden='true'></canvas>
+<header class='top'>
+<div class='brand'><span class='logo'><svg viewBox='0 0 32 32' width='28' height='28'><path d='M3 20c4-9 8 9 13 0s9 9 13 0' stroke='#19e3cf' stroke-width='3' fill='none' stroke-linecap='round'/></svg></span><div><b>ONYL</b><small>On-chain Liquidity Intelligence</small></div></div>
+<nav class='tabs' id='tabs'></nav>
+<div class='right'><span class='net'><i></i>GIWA Sepolia · testnet</span><button class='btn' id='wallet'>Connect wallet</button></div>
+</header>
+<section class='hero'><h1>See the liquidity.<br><span>Then act on it.</span></h1><p>Explore GIWA pools, watch liquidity move, compare tokens and swap through the Ammora SDK, all in one place.</p></section>
+<main id='view'></main>
+<footer class='foot'>ONYL is testnet software built with @ammora-protocol/sdk 0.3.9 on GIWA Sepolia (chain 91342). The Ammora SDK is beta and unaudited. Never use real funds. Not affiliated with Ammora Labs. <a href='https://docs.ammora.org/guides/sdk-quickstart' target='_blank' rel='noopener'>SDK docs</a> · <a href='https://sepolia-explorer.giwa.io' target='_blank' rel='noopener'>Explorer</a></footer>
+<div id='toast' class='toast'></div>
+<script type='module' src='/src/main.js'></script>
+</body>
+</html>
