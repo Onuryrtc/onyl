@@ -1,0 +1,67 @@
+@import "@fontsource/instrument-sans/400.css";
+@import "@fontsource/instrument-sans/500.css";
+@import "@fontsource/instrument-sans/600.css";
+@import "@fontsource/instrument-serif/400.css";
+@import "@fontsource/instrument-serif/400-italic.css";
+@import "@fontsource/ibm-plex-mono/400.css";
+@import "@fontsource/ibm-plex-mono/500.css";
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #07111c;
+  --color-navy: #0e1c33;
+  --color-panel: #122743;
+  --color-line: #2a4468;
+  --color-fg: #e7f1ff;
+  --color-muted: #8eabc8;
+  --color-electric: #3d7eff;
+  --color-aqua: #2ee0c5;
+  --font-sans: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Instrument Serif", ui-serif, Georgia, serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --radius-card: 1.25rem;
+}
+
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  html,
+  body {
+    background: var(--color-bg);
+    color: var(--color-fg);
+    font-family: var(--font-sans);
+    min-height: 100%;
+  }
+
+  body {
+    background-image:
+      linear-gradient(to right, color-mix(in oklab, var(--color-line) 35%, transparent) 1px, transparent 1px),
+      linear-gradient(to bottom, color-mix(in oklab, var(--color-line) 35%, transparent) 1px, transparent 1px);
+    background-size: 56px 56px;
+    background-position: -1px -1px;
+  }
+
+  ::selection {
+    background: color-mix(in oklab, var(--color-aqua) 35%, transparent);
+    color: var(--color-fg);
+  }
+}
+
+@utility glass {
+  background: color-mix(in oklab, var(--color-navy) 78%, transparent);
+  border: 1px solid color-mix(in oklab, var(--color-line) 85%, transparent);
+  box-shadow: 0 18px 50px color-mix(in oklab, black 35%, transparent);
+  backdrop-filter: blur(16px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
